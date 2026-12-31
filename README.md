@@ -1,5 +1,7 @@
 # Email signature studio
 
+Live site: https://rockyahmed.github.io/new-signature/
+
 React + TypeScript + Vite. No backend: edits are kept in the visitor's own browser.
 
 - `npm run dev` – run locally
@@ -9,7 +11,7 @@ React + TypeScript + Vite. No backend: edits are kept in the visitor's own brows
 
 1. Open the site, press **Edit page**, and change wording, colors, logo, layouts and the signature.
 2. Press **Export settings** to get `site-config.json`.
-3. Put that file in `public/`, rebuild and deploy. New visitors, and anyone who presses **Reset all**, start from it.
+3. Put that file in `public/`, commit and push. The live site rebuilds itself. New visitors, and anyone who presses **Reset all**, start from it.
 
 ## Where things are
 
